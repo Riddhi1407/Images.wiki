@@ -16,3 +16,15 @@
 - Most of the layout is correct just need changes in oscillator and capacitor placement
 - No signal traces under crystal and no vias on clock trace
 - Do not place inductors near crystal.
+
+# RF Design
+
+Trace Width: 0.015 mm  
+Trace Spacing: 0.0152 mm
+
+# USB 
+
+Trace Width: 0.38 mm  
+Trace Spacing: 0.9 mm  
+Traget Impedance: 45.3800  
+Differential Impedance: 90.2300
