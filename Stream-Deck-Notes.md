@@ -28,3 +28,9 @@ Trace Width: 0.38 mm
 Trace Spacing: 0.9 mm  
 Traget Impedance: 45.3800  
 Differential Impedance: 90.2300
+
+# Power
+
+Current: 2A  
+Trace Width (Internal): 2.6695 mm  
+Trace Width (External): 1.0261 mm
