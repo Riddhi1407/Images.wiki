@@ -11,5 +11,21 @@ May also add and LED if the battery capacity allows, this will be decided after 
 
 - Battery : *CR-2032* ( [Digikey](https://www.digikey.in/en/products/detail/wec/BR-2032-HF1N/14721471) , [Alibaba1](https://www.alibaba.com/product-detail/Panasonic-CR2032-BN-3V-Lithium-Battery_1600875196549.html?spm=a2700.prosearch.normal_offer.d_title.4dee67af5mFEgg&priceId=0f3381e182ff4d8ba7c16071e13173a9) , [Alibaba2](https://www.alibaba.com/product-detail/Wholesale-Gaonengmax-Lithium-Cell-CR2032-3V_1600774757157.html?spm=a2700.prosearch.normal_offer.d_title.4dee67af5mFEgg&priceId=0f3381e182ff4d8ba7c16071e13173a9) , [Robu (India)]() )
 
+**Assembled PCB Height**
 
+- PCB: 1.6 mm
+- Puya PY32: O.5 mm
+- Buzzer: 3 mm
+- CR2032 Battery With Holder: 6.8 mm
+- Resistor(0402): 0.35 mm
+- Ceramic Capacitor(0402): 0.5 mm
+- Tantalum Capacitor(1608): 0.85 mm
+- Diode(0402): 0.35 mm
+- BC547(SOT-23): 0.9 mm
+
+Tallest Component on Front of PCB - Buzzer: 3 mm  
+Tallest Component on Back of PCB - CR2032 Battery With Holder: 6.8 mm  
+
+Total Height = Tallest Component on Front of PCB + PCB + Tallest Component on Back of PCB  
+Total Height = 3 mm + 1.6 mm + 6.8 mm = 11.4 mm
 
